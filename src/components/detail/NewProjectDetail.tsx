@@ -115,6 +115,7 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
           ))}
         </div>
 
+        <div className="mt-6 grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl bg-slate-900 p-6 text-white">
             <h3 className="font-display text-xl font-semibold">Rebates &amp; discounts</h3>
             <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-slate-200">
