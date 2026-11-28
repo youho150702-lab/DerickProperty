@@ -115,26 +115,6 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
           ))}
         </div>
 
-        <div className="mt-6 grid gap-6 md:grid-cols-2">
-          <div className="rounded-2xl bg-slate-900 p-6 text-white">
-            <h3 className="font-display text-xl font-semibold">Rebates &amp; discounts</h3>
-            <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-slate-200">
-              {p.rebates.map((r) => (
-                <li key={r}>{r}</li>
-              ))}
-            </ul>
-            {p.bumiNote && <p className="mt-3 text-sm text-amber-300">{p.bumiNote}</p>}
-          </div>
-          <div className="rounded-2xl border border-slate-200 p-6">
-            <h3 className="font-display text-xl font-semibold text-slate-900">Legal fees &amp; more</h3>
-            <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm">
-              {p.legalPerks.map((r) => (
-                <li key={r}>{r}</li>
-              ))}
-            </ul>
-            <p className="mt-4 text-sm font-semibold text-slate-900">Panel banks</p>
-            <p className="mt-1 text-sm">{p.panelBanks.join(", ")}</p>
-          </div>
         </div>
 
         <div className="mt-8">
