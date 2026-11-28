@@ -115,7 +115,7 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
           ))}
         </div>
 
-        </div>
+      
 
         <div className="mt-8">
           <WhatsAppButton message={rebateMessage(p)} size="lg">
