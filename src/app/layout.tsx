@@ -42,7 +42,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   {c.label}
                 </Link>
               ))}
-            </nav>
+             <Link href="/articles" className="hover:text-amber-700">
+                Articles
+              </Link>
+              </nav>
             <a
               href={waLink("Hi, I'd like to know more about your latest property listings.")}
               target="_blank"

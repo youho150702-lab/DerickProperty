@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { allArticles } from "@/data/articles";
 import { allListings, listingPath } from "@/data";
 import { CATEGORY_LIST } from "@/lib/categories";
 import { SITE_URL } from "@/lib/constants";
@@ -18,5 +19,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.9,
     })),
+     { url: `${SITE_URL}/articles`, lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.7 },
+    ...allArticles().map((a) => ({
+      url: `${SITE_URL}/articles/${a.slug}`,
+      lastModified: new Date(a.updatedAt ?? a.publishedAt),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+       })),
   ];
 }
