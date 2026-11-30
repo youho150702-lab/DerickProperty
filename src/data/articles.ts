@@ -115,7 +115,7 @@ function buildTrybeReview(p: NewProjectListing): Article {
 
   return {
     slug: "trybe-residences-subang-jaya-review",
-    published: false, // <- review the facts below, then change to true
+    published: true, // <- review the facts below, then change to true
     title: `Trybe Residences @ SJ7 Review: ${p.tenure ?? ""} From ${fmtRM(fromPrice)}`.replace("  ", " "),
     excerpt: `Trybe Residences @ SJ7 review: ${p.tenure?.toLowerCase()} serviced apartment by Sime Darby Property, ${sizes}, from ${fmtRM(fromPrice)}, ${walk} walk to USJ 7 LRT & BRT.`,
     category: "Project Review",
@@ -134,7 +134,7 @@ function buildTrybeReview(p: NewProjectListing): Article {
       { type: "h2", text: "Quick answer: who is Trybe Residences for?" },
       {
         type: "p",
-        text: `Trybe suits a buyer who wants freehold, a train within walking distance and a well-known developer behind the building, and who is not in a hurry. The USJ 7 LRT and BRT interchange is about ${walk} on foot, and the expected completion is ${p.completion}. The trade-off is time: you wait several years for the keys, and the area around the project is still being built.`,
+        text: `Trybe Residences suits a buyer who wants freehold, a MRT and BRT interchange station within walking distance and a well-known developer behind the building, and who is not in a hurry. The USJ 7 LRT and BRT interchange is about ${walk} on foot, and the expected completion is ${p.completion}. The trade-off is time: you wait several years for the keys, and the area around the project is still being built.`,
       },
       {
         type: "callout",
@@ -173,7 +173,7 @@ function buildTrybeReview(p: NewProjectListing): Article {
       { type: "h2", text: "About the developer" },
       {
         type: "p",
-        text: `Trybe is developed by ${p.developer} and designed by ${p.architect}. It sits in the SJ7 Township masterplan, and the project carries a ${p.greenCert ?? "green building"} rating. Ask for the full facility list and the facility floor plan at the sales gallery.`,
+        text: `Trybe Residences is developed by ${p.developer} and designed by ${p.architect}. It sits in the SJ7 Township masterplan, and the project carries a ${p.greenCert ?? "green building"} rating. Ask for the full facility list and the facility floor plan at the sales gallery.`,
       },
 
       { type: "h2", text: "What is near Trybe Residences?" },
