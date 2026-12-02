@@ -52,6 +52,22 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     },
   };
 }
+function Rich({ text }: { text: string }) {
+  const parts = text.split(/\*\*(.+?)\*\*/g);
+  return (
+    <>
+      {parts.map((part, i) =>
+        i % 2 === 1 ? (
+          <strong key={i} className="font-semibold text-slate-900">
+            {part}
+          </strong>
+        ) : (
+          part
+        )
+      )}
+    </>
+  );
+}
 
 function Block({ b }: { b: ArticleBlock }) {
   switch (b.type) {
@@ -64,12 +80,12 @@ function Block({ b }: { b: ArticleBlock }) {
     case "h3":
       return <h3 className="mt-8 font-display text-xl font-semibold text-slate-900">{b.text}</h3>;
     case "p":
-      return <p className="mt-5 leading-relaxed">{b.text}</p>;
-    case "ul":
+      return <p className="mt-5 leading-relaxed"><Rich text={b.text} /></p>;
+          case "ul":
       return (
         <ul className="mt-5 list-disc space-y-2 pl-6">
           {b.items.map((i) => (
-            <li key={i}>{i}</li>
+            <li key={i}><Rich text={i} /></li>
           ))}
         </ul>
       );
@@ -99,7 +115,7 @@ function Block({ b }: { b: ArticleBlock }) {
                 <tr key={i}>
                   {row.map((cell, j) => (
                     <td key={j} className={`px-4 py-3 align-top ${j === 0 ? "font-medium text-slate-900" : ""}`}>
-                      {cell}
+                   <Rich text={cell} />
                     </td>
                   ))}
                 </tr>
@@ -112,7 +128,7 @@ function Block({ b }: { b: ArticleBlock }) {
       return (
         <aside className="mt-8 rounded-2xl border-l-4 border-amber-600 bg-amber-50 p-5">
           {b.title && <p className="font-semibold text-slate-900">{b.title}</p>}
-          <p className={b.title ? "mt-1" : ""}>{b.text}</p>
+         <p className={b.title ? "mt-1" : ""}><Rich text={b.text} /></p>
         </aside>
       );
     case "cta":
