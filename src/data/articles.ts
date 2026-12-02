@@ -155,10 +155,12 @@ function buildTrybeReview(p: NewProjectListing): Article {
       {
         type: "ul",
         items: [
+          "First time Home Buyer with below RM520k budget",
           "Buyers who want freehold within a short walk of the LRT and BRT",
           "Couples or small families working in Subang Jaya, Sunway or along the Kelana Jaya line",
           "Buyers who like flexible layouts and can wait until " + p.completion,
-          "Investors looking at a rental location near colleges and medical centres (rental returns are not guaranteed)",
+          "Investors looking at a rental location near colleges and medical centres",
+          "Investors looking for early stage of a Township development with potential capital growth",
         ],
       },
       { type: "h3", text: "Think twice if" },
@@ -166,8 +168,10 @@ function buildTrybeReview(p: NewProjectListing): Article {
         type: "ul",
         items: [
           "You need to move in before " + p.completion,
-          "You compare mainly on the lowest price per square foot",
-          "You drive everywhere and do not need the train",
+          "You want immediate rental income rather than waiting for few years construction timeline",
+          "You prefer moving into a mature neighborhood where surrounded by shops, offices, and amenities that are 100% operational today",
+          "You prefer a quiet, low-density residential environment over a bustling USJ 7 commercial and transit hub",
+          "You wan't strictly residential-titled strata living rather than a serviced residence under commercial utility rates",
         ],
       },
 
