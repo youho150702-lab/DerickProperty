@@ -134,7 +134,11 @@ function buildTrybeReview(p: NewProjectListing): Article {
       { type: "h2", text: "Quick answer: who is Trybe Residences for?" },
       {
         type: "p",
-        text: `Trybe Residences suits a buyer who wants freehold, a MRT and BRT interchange station within walking distance and a well-known developer behind the building, and who is not in a hurry. The USJ 7 LRT and BRT interchange is about ${walk} on foot, and the expected completion is ${p.completion}. The trade-off is time: you wait several years for the keys, and the area around the project is still being built.`,
+        text: `Car-Free Commuters & Professionals: Trybe Residences suits a buyer who wants freehold, a USJ 7 LRT (Kelana Jaya Line) and BRT Sunway Line interchange station within walking distance and a well-known developer behind the building. It provides direct, traffic-free access to Monash University, Sunway University, Taylor's University, SS15, KL Sentral and even the landmark of Malaysia, KLCC. The USJ 7 LRT and BRT interchange is about 400m on foot, and the expected completion is ${p.completion}. The trade-off is time: you wait several years for the keys, and the area around the project is still being built.`,
+      },
+       {
+        type: "p",
+        text: `First-time Home Buyers: For first-time homebuyers trying to enter the mature Subang Jaya property market, Trybe Residence by Sime Darby Property lowers both upfront financial barrier and the long-term lifestyle cost. Unlike buying a completed Subang Jaya Subsale condo, Trybe Residence, which is an under-construction project, lets you pay progressive interest based on construction stages until its completion date in 2031. This gives young buyers few years buffer time to build their savings and grow their income before full loan repayments begin. Plus, this project is said to be zero downpayment needed, before the project complete, all you need is just booking fee and progressive interest only. This is a good option for first-time homebuyers who are looking for a freehold property in Subang Jaya.`,
       },
       {
         type: "callout",
