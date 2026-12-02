@@ -147,7 +147,7 @@ function buildTrybeReview(p: NewProjectListing): Article {
       {
         type: "callout",
         title: "In one line",
-        text: `${p.tenure} ${p.propertyType.toLowerCase()} by Sime Darby Property in USJ 7, Subang Jaya, from ${fmtRM(fromPrice)}.`,
+        text: `The Best Time to enter a District is before it Fully Matures`,
       },
 
       { type: "h2", text: "Our view" },
