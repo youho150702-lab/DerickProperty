@@ -49,8 +49,19 @@ export const newProjects: NewProjectListing[] = [
       { id: "type-b", name: "Type B", sizeSqft: 920, bedrooms: 3, bathrooms: 2, carparks: "2 Carparks", priceFrom: 717000,image: "/image/Trybe-Residence-sj7-subang-jaya-Layout-TypeB.png"  },
     ],
         images: 
-      ["/image/Trybe-Residence-sj7-subang-jaya-entrance.png"],
-
+      [
+        "/image/Trybe-Residence-sj7-subang-jaya-entrance.png",
+        "/image/trybe_residence_covered_walkway.jpg",
+        "/image/trybe_residence_facilities1.jpg",
+        "/image/trybe_residence_facilities2.jpg",
+        "/image/Trybe-Residence-sj7-subang-jaya-Layout-TypeA.png",
+        "/image/Trybe-Residence-sj7-subang-jaya-Layout-TypeB.png",
+        "/image/trybe_residence_artist_impression.jpg",
+        "/image/trybe_residence_swimming_pool.jpg",
+        "/image/trybe_residence_tower.jpg",
+        "/image/trybe_residence_facilities_list.png",
+      ]
+        
     usps: [
       { title: "Master developer of Subang Jaya", description: "Built by Sime Darby Property, the township developer behind much of Subang Jaya." },
       { title: "Top masterplan district", description: "Part of the SJ7 Township masterplan, with future Highline connectivity." },
