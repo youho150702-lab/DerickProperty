@@ -61,7 +61,7 @@ export const newProjects: NewProjectListing[] = [
         "/image/trybe_residence_tower.jpg",
         "/image/trybe_residence_facilities_list.png",
       ]
-        
+        ,
     usps: [
       { title: "Master developer of Subang Jaya", description: "Built by Sime Darby Property, the township developer behind much of Subang Jaya." },
       { title: "Top masterplan district", description: "Part of the SJ7 Township masterplan, with future Highline connectivity." },
