@@ -39,11 +39,6 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
       finalTitle={`Get the price list and rebate package for ${p.shortTitle}`}
       finalText="Message us on WhatsApp and we will send the E-Brochure, floor plans and the latest package. No obligation."
     >
-      {p.images?.length ? (
-        <Section id="gallery" title="Gallery">
-          <Gallery images={p.images} alt={p.title} />
-        </Section>
-      ) : null}
 
  {p.introduction?.length ? (
         <Section id="introduction" title="Introduction">
@@ -100,6 +95,12 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
           ))}
         </div>
       </Section>
+      
+      {p.images?.length ? (
+        <Section id="gallery" title="Gallery">
+          <Gallery images={p.images} alt={p.title} />
+        </Section>
+      ) : null}
 
       <Section id="sales-package" title="Sales package & furnishing options" intro="Limited-time package. Choose a fully furnished unit, or take a cash rebate and furnish it yourself.">
         <div className="grid gap-6 md:grid-cols-2">
