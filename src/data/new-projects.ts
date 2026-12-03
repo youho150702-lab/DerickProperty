@@ -54,11 +54,11 @@ export const newProjects: NewProjectListing[] = [
         "/image/trybe_residence_covered_walkway.jpg",
         "/image/trybe_residence_facilities1.jpg",
         "/image/trybe_residence_facilities2.jpg",
-        "/image/Trybe-Residence-sj7-subang-jaya-Layout-TypeA.png",
-        "/image/Trybe-Residence-sj7-subang-jaya-Layout-TypeB.png",
         "/image/trybe_residence_artist_impression.jpg",
         "/image/trybe_residence_swimming_pool.jpg",
         "/image/trybe_residence_tower.jpg",
+        "/image/Trybe-Residence-sj7-subang-jaya-Layout-TypeA.png",
+        "/image/Trybe-Residence-sj7-subang-jaya-Layout-TypeB.png",
         "/image/trybe_residence_facilities_list.png",
       ]
         ,
