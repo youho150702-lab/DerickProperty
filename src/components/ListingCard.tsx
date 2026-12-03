@@ -8,11 +8,11 @@ export function ListingCard({ s }: { s: ListingSummary }) {
   return (
     <Link
       href={s.href}
-      className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition-shadow hover:shadow-xl"
+      className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
     >
       <div className="relative h-44 bg-slate-900">
         {s.image ? (
-          <Image src={s.image} alt={s.title} fill sizes="(min-width:1024px) 380px, 100vw" className="object-cover" />
+          <Image src={s.image} alt={s.title} fill sizes="(min-width:1024px) 380px, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
         ) : (
           <div
             aria-hidden

@@ -8,3 +8,18 @@ html { scroll-behavior: smooth; }
 }
 body { @apply bg-white text-slate-700 antialiased; }
 :focus-visible { outline: 2px solid #d97706; outline-offset: 2px; }
+
+/* --- animations (added by add-animations.js) --- */
+@keyframes heroZoom {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+.hero-zoom { animation: heroZoom 14s ease-out both; }
+.fade-up { animation: fadeUp 0.9s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-zoom, .fade-up { animation: none; }
+}

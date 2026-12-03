@@ -1,3 +1,4 @@
+import { Reveal } from "../Reveal";
 import Image from "next/image";
 import Link from "next/link";
 import { CATEGORIES } from "@/lib/categories";
@@ -8,10 +9,12 @@ import { WhatsAppButton } from "../WhatsAppButton";
 export function Section({ id, title, intro, children }: { id: string; title: string; intro?: string; children: React.ReactNode }) {
   return (
     <section id={id} className="scroll-mt-6">
+      <Reveal>
       <h2 className="font-display text-2xl font-semibold text-slate-900 md:text-3xl">{title}</h2>
       <div className="mt-2 h-0.5 w-12 bg-amber-600" />
       {intro && <p className="mt-4 max-w-2xl">{intro}</p>}
       <div className="mt-8">{children}</div>
+      </Reveal>
     </section>
   );
 }
@@ -77,7 +80,7 @@ export function DetailShell({ listing, heroTags, priceText, message, cta, second
       <section className="relative overflow-hidden bg-slate-900 text-white">
                 {heroImg ? (
           <>
-            <Image src={heroImg} alt="" fill priority sizes="100vw" className="object-cover" />
+            <Image src={heroImg} alt="" fill priority sizes="100vw" className="object-cover hero-zoom" />
             <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/70 to-slate-900/40" />
           </>
         ) : (
@@ -87,7 +90,7 @@ export function DetailShell({ listing, heroTags, priceText, message, cta, second
             style={{ backgroundImage: "repeating-linear-gradient(90deg, rgba(217,119,6,.6) 0 1px, transparent 1px 36px)" }}
           />
         )}
-        <div className="relative mx-auto max-w-6xl px-5 py-16 md:py-24">
+        <div className="relative mx-auto max-w-6xl px-5 py-16 md:py-24 fade-up">
           <Link href={`/${cat.slug}`} className="text-sm text-slate-300 hover:text-white">
             All {cat.label.toLowerCase()}
           </Link>
