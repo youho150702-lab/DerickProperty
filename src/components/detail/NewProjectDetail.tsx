@@ -43,6 +43,16 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
           <Gallery images={p.images} alt={p.title} />
         </Section>
       ) : null}
+      
+ {p.introduction?.length ? (
+        <Section id="introduction" title="Introduction">
+          <div className="max-w-3xl space-y-4 leading-relaxed">
+            {p.introduction.map((para, i) => (
+              <p key={i}>{para}</p>
+            ))}
+          </div>
+        </Section>
+      ) : null}
 
       <Section id="highlights" title={`Why ${p.shortTitle}`}>
         <ul className="grid gap-x-8 gap-y-6 sm:grid-cols-2">

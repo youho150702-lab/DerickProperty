@@ -26,6 +26,9 @@ export const newProjects: NewProjectListing[] = [
     tenure: "Freehold",
     price: 520000,
     tags: ["Freehold", "TOD / Walking to LRT & BRT"],
+     introduction: [
+      "Have you lost the opportunity for **Hype Residence**? Don't worry, **Trybe Residence** is coming. Trybe Residence is the second phase of the **Subang Jaya Xchange Township (SJX)**. Trybe Residence located at USJ 7, which is a premier **Freehold** Transit-Oriented Development (TOD) serviced apartment in the heart of Subang Jaya, master-planned and developed by **Sime Darby Property**. The price of Trybe Residence **starting from RM520,000 only**! However, **Freehold TOD** is one of the most unique selling points for Trybe Residence among all the Subang Jaya new projects. Besides own stay, whether you are a first-time homebuyer seeking a trusted Sime Darby new project in Subang Jaya or an **investor** targeting strong student and corporate rental demand, Trybe Residence @ SJ7 combines rare Freehold tenure, flexible furnishing or cash rebate packages. The entry price for Trybe Residence is one of the most lowest project in Subang Jaya and long-term capital growth potential in one of Selangor's most established addresses.",
+    ],
 
     heroImage: "/image/Trybe-Residence-sj7-subang-jaya-heroimage.png",
 

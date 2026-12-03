@@ -69,6 +69,7 @@ export interface FurnishingOption {
 
 export interface NewProjectListing extends BaseListing {
   type: "new-project";
+  introduction?: string[];
   developer: string;
   architect: string;
   landTitle: string;
