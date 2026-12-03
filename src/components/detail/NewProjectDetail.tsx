@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { NewProjectListing } from "@/data/types";
+import { Rich } from "../Rich";
 import { bedroomRange, sizeRange } from "@/data";
 import { fmtRM } from "@/lib/constants";
 import { defaultMessage, rebateMessage, unitMessage } from "@/lib/whatsapp";
@@ -43,12 +44,12 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
           <Gallery images={p.images} alt={p.title} />
         </Section>
       ) : null}
-      
+
  {p.introduction?.length ? (
         <Section id="introduction" title="Introduction">
           <div className="max-w-3xl space-y-4 leading-relaxed">
             {p.introduction.map((para, i) => (
-              <p key={i}>{para}</p>
+                <p key={i}><Rich text={para} /></p>
             ))}
           </div>
         </Section>
