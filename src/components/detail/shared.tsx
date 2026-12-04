@@ -45,16 +45,35 @@ export function CheckList({ items }: { items: string[] }) {
 }
 
 export function ConnectivityList({ items }: { items: Connectivity[] }) {
+  // Group by `category`, keeping the order in which each category first appears
+  const groups: { title: string; items: Connectivity[] }[] = [];
+  for (const c of items) {
+    const title = c.category ?? "";
+    let group = groups.find((g) => g.title === title);
+    if (!group) {
+      group = { title, items: [] };
+      groups.push(group);
+    }
+    group.items.push(c);
+  }
+
   return (
-    <ul className="divide-y divide-slate-200 rounded-2xl border border-slate-200">
-      {items.map((c) => (
-        <li key={c.place} className={`flex items-center gap-4 p-4 ${c.highlight ? "bg-amber-50" : ""}`}>
-          <span className="w-16 shrink-0 font-display text-xl font-semibold text-slate-900">{c.distance}</span>
-          <span className="w-20 shrink-0 text-sm text-slate-500">{c.mode}</span>
-          <span className="text-sm text-slate-800">{c.place}</span>
-        </li>
+    <div className="space-y-8">
+      {groups.map((g) => (
+        <div key={g.title || "all"}>
+          {g.title && <h3 className="mb-3 font-display text-lg font-semibold text-slate-900">{g.title}</h3>}
+          <ul className="divide-y divide-slate-200 rounded-2xl border border-slate-200">
+            {g.items.map((c, i) => (
+              <li key={`${c.place}-${i}`} className={`flex items-center gap-4 p-4 ${c.highlight ? "bg-amber-50" : ""}`}>
+                <span className="w-16 shrink-0 font-display text-xl font-semibold text-slate-900">{c.distance}</span>
+                <span className="w-20 shrink-0 text-sm text-slate-500">{c.mode}</span>
+                <span className="text-sm text-slate-800">{c.place}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       ))}
-    </ul>
+    </div>
   );
 }
 

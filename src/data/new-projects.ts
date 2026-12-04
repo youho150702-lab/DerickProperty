@@ -73,15 +73,15 @@ export const newProjects: NewProjectListing[] = [
       { title: "Speed-ramp car park", description: "Speed-ramp parking on Level 1–6 for fast, easy access to your car." },
     ],
 
-    connectivity: [
-      { distance: "200m", mode: "Walking", place: "SJ7 Upcoming Collaboration Hub" },
-      { distance: "500m", mode: "Walking", place: "USJ Taipan LRT Station" },
-      { distance: "650m", mode: "Walking", place: "USJ 7 Station (LRT Kelana Jaya Line & BRT Sunway Line Interchange)", highlight: true },
-      { distance: "650m", mode: "Walking", place: "LRT Feeder Bus & MyRapid Smart Selangor Bus Services" },
-      { distance: "800m", mode: "Walking", place: "Cilantro Culinary Academy" },
-      { distance: "1.1km", mode: "Driving", place: "QHC / OSC Orthopaedic Specialist Centre" },
-      { distance: "2.0km", mode: "Driving", place: "International Medical College (IMC)" },
-      { distance: "3.6km", mode: "Driving", place: "Subang Jaya Medical Centre (SJMC)" },
+      connectivity: [
+      { category: "Train & transport", distance: "500m", mode: "Walking", place: "USJ Taipan LRT Station" },
+      { category: "Train & transport", distance: "650m", mode: "Walking", place: "USJ 7 Station (LRT Kelana Jaya Line & BRT Sunway Line Interchange)", highlight: true },
+      { category: "Train & transport", distance: "650m", mode: "Walking", place: "LRT Feeder Bus & MyRapid Smart Selangor Bus Services" },
+      { category: "Education", distance: "800m", mode: "Walking", place: "Cilantro Culinary Academy" },
+      { category: "Education", distance: "2.0km", mode: "Driving", place: "International Medical College (IMC)" },
+      { category: "Healthcare", distance: "1.1km", mode: "Driving", place: "QHC / OSC Orthopaedic Specialist Centre" },
+      { category: "Healthcare", distance: "3.6km", mode: "Driving", place: "Subang Jaya Medical Centre (SJMC)" },
+      { category: "Township", distance: "200m", mode: "Walking", place: "SJ7 Upcoming Collaboration Hub" },
     ],
 
     rebates: [

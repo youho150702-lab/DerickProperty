@@ -137,7 +137,7 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
       </Section>
 
       {p.connectivity?.length ? (
-        <Section id="connectivity" title="Connectivity & amenities">
+        <Section id="connectivity" title="What's nearby Trybe Residences?">
           <ConnectivityList items={p.connectivity} />
         </Section>
       ) : null}

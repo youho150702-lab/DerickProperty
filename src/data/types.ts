@@ -7,6 +7,7 @@ export interface Connectivity {
   mode: "Walking" | "Driving";
   place: string;
   highlight?: boolean;
+  category?: string; // e.g. "Train & transport", used to group the list
 }
 
 export interface Faq {
