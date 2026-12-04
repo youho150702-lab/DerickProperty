@@ -4,7 +4,7 @@ export type Furnishing = "Fully Furnished" | "Partly Furnished" | "Unfurnished";
 
 export interface Connectivity {
   distance: string;
-  mode: "Walking" | "Driving";
+  mode: "Walking" | "Driving"| "LRT"| "BRT";
   place: string;
   highlight?: boolean;
   category?: string; // e.g. "Train & transport", used to group the list

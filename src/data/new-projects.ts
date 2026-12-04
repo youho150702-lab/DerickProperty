@@ -74,14 +74,23 @@ export const newProjects: NewProjectListing[] = [
     ],
 
       connectivity: [
-      { category: "Train & transport", distance: "500m", mode: "Walking", place: "USJ Taipan LRT Station" },
-      { category: "Train & transport", distance: "650m", mode: "Walking", place: "USJ 7 Station (LRT Kelana Jaya Line & BRT Sunway Line Interchange)", highlight: true },
-      { category: "Train & transport", distance: "650m", mode: "Walking", place: "LRT Feeder Bus & MyRapid Smart Selangor Bus Services" },
-      { category: "Education", distance: "800m", mode: "Walking", place: "Cilantro Culinary Academy" },
-      { category: "Education", distance: "2.0km", mode: "Driving", place: "International Medical College (IMC)" },
-      { category: "Healthcare", distance: "1.1km", mode: "Driving", place: "QHC / OSC Orthopaedic Specialist Centre" },
-      { category: "Healthcare", distance: "3.6km", mode: "Driving", place: "Subang Jaya Medical Centre (SJMC)" },
-      { category: "Township", distance: "200m", mode: "Walking", place: "SJ7 Upcoming Collaboration Hub" },
+      { category: "Train & transport", distance: "400m", mode: "Walking", place: "USJ 7 LRT Station (LRT Kelana Jaya Line)", highlight: true },
+      { category: "Train & transport", distance: "400m", mode: "Walking", place: "USJ 7 BRT Station (BRT Sunway Line Interchange)", highlight: true },
+      { category: "Education", distance: "2 Stops", mode: "BRT", place: "Sunway University" },
+      { category: "Education", distance: "2 Stops", mode: "BRT", place: "Monash University" },
+      { category: "Education", distance: "3 Stops", mode: "BRT", place: "Taylor's University" },
+      { category: "Education", distance: "6 Stops", mode: "BRT", place: "The One Academy" },
+      { category: "Education", distance: "4.5km", mode: "Driving", place: "INTI College Subang" },
+      { category: "Shopping & Retail Malls", distance: "1 Stop", mode: "BRT", place: "Mydin & Giant USJ 1" },
+      { category: "Shopping & Retail Malls", distance: "4 Stops", mode: "BRT", place: "Sunway Pyramid" },
+      { category: "Shopping & Retail Malls", distance: "750m", mode: "Walking", place: "Da Men Mall & Summit USJ" },
+      { category: "Shopping & Retail Malls", distance: "5.9km", mode: "Driving", place: "Subang Parade & Main Place Mall" },
+      { category: "Food & Beverage Hotspots", distance: "1.2km", mode: "Driving", place: "USJ Taipan Business Centre" },
+      { category: "Food & Beverage Hotspots", distance: "5.1km", mode: "Driving", place: "SS15 Courtyard & Cafe Streets" },
+      { category: "Healthcare", distance: "2 Stops", mode: "BRT", place: "Sunway Medical Centre" },
+      { category: "Healthcare", distance: "950m", mode: "Driving", place: "QHC Medical Centre & Taipan Clinics" },
+      { category: "Healthcare", distance: "4.7km", mode: "Driving", place: "Subang Jaya Medical Centre (SJMC)" },
+    
     ],
 
     rebates: [
