@@ -42,7 +42,7 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
 
  {p.introduction?.length ? (
         <Section id="introduction" title="Introduction">
-          <div className="max-w-3xl space-y-4 leading-relaxed text-justify hyphens-auto">
+          <div className="max-w-3xl space-y-4 leading-relaxed text-justify">
             {p.introduction.map((para, i) => (
                 <p key={i}><Rich text={para} /></p>
             ))}
