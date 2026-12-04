@@ -65,7 +65,7 @@ export function ConnectivityList({ items }: { items: Connectivity[] }) {
           <ul className="divide-y divide-slate-200 rounded-2xl border border-slate-200">
             {g.items.map((c, i) => (
               <li key={`${c.place}-${i}`} className={`flex items-center gap-4 p-4 ${c.highlight ? "bg-amber-50" : ""}`}>
-                <span className="w-16 shrink-0 font-display text-xl font-semibold text-slate-900">{c.distance}</span>
+                <span className="w-20 shrink-0 font-display text-xl font-semibold text-slate-900">{c.distance}</span>
                 <span className="w-20 shrink-0 text-sm text-slate-500">{c.mode}</span>
                 <span className="text-sm text-slate-800">{c.place}</span>
               </li>
