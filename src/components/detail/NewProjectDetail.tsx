@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { LoanCalculator } from "../LoanCalculator";
 import type { NewProjectListing } from "@/data/types";
 import { Rich } from "../Rich";
 import { bedroomRange, sizeRange } from "@/data";
@@ -65,7 +66,7 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
         <FactsTable facts={facts} />
       </Section>
 
-           <Section id="layouts" title="Unit layouts & starting price" intro="Starting SPA prices. Nett price depends on floor, facing and the package you pick.">
+           <Section id="ffs" title="Unit layouts & starting price" intro="Starting SPA prices. Nett price depends on floor, facing and the package you pick.">
         <div className="grid gap-6 sm:grid-cols-2">
           {p.units.map((u) => (
             <article key={u.id} className="flex flex-col rounded-2xl border border-slate-200 p-6">
@@ -94,6 +95,14 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
             </article>
           ))}
         </div>
+      </Section>
+
+            <Section id="loan-calculator" title="Estimate your monthly instalment">
+        <LoanCalculator
+          defaultPrice={p.price}
+          contextName={p.shortTitle}
+          options={p.units.map((u) => ({ label: `${u.name} (${u.sizeSqft} sq.ft.)`, price: u.priceFrom }))}
+        />
       </Section>
       
       {p.images?.length ? (

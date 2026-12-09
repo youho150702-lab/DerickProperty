@@ -44,7 +44,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               ))}
              <Link href="/articles" className="hover:text-amber-700">
                 Articles
+                
               </Link>
+              <Link href="/loan-calculator" className="hover:text-amber-700">
+                Loan Calculator
               </nav>
             <a
               href={waLink("Hi, I'd like to know more about your latest property listings.")}
