@@ -49,12 +49,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/loan-calculator" className="hover:text-amber-700">
                 Loan Calculator
               </nav>
-            <a
+            <a>
               href={waLink("Hi, I'd like to know more about your latest property listings.")}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700"
-            >
+            
               WhatsApp Us
             </a>
           </div>
