@@ -16,7 +16,7 @@ export const newProjects: NewProjectListing[] = [
     shortTitle: "Trybe Residences @ SJ7",
     tagline: "Freehold TOD Serviced Apartment by Sime Darby Property in Subang Jaya",
     description:
-      "Freehold serviced apartment by Sime Darby Property at SJ7, USJ 7, Subang Jaya. 730–920 sq.ft., 2–3 bedrooms, 650m walk to USJ 7 LRT & BRT interchange.",
+      "Freehold serviced apartment by Sime Darby Property at SJ7, USJ 7, Subang Jaya. 730–920 sq.ft., 2–3 bedrooms, 400m walk to USJ 7 LRT & BRT interchange.",
     status: "available",
     area: "Subang Jaya",
     city: "Subang Jaya",
@@ -65,7 +65,7 @@ export const newProjects: NewProjectListing[] = [
     usps: [
       { title: "Master developer of Subang Jaya", description: "Built by Sime Darby Property, the township developer behind much of Subang Jaya." },
       { title: "Top masterplan district", description: "Part of the SJ7 Township masterplan, with future Highline connectivity." },
-      { title: "650m walk to LRT & BRT", description: "Walkway link to USJ 7 Station, the LRT Kelana Jaya Line and BRT Sunway Line interchange." },
+      { title: "400m walk to LRT & BRT", description: "Walkway link to USJ 7 Station, the LRT Kelana Jaya Line and BRT Sunway Line interchange." },
       { title: "Freehold, Subang Jaya address", description: "Freehold serviced apartment with a prestigious Subang Jaya postcode." },
       { title: "Flexi layouts", description: "Hackable walls let you reshape the space to suit your household." },
       { title: "Strong rental demand", description: "Nearby colleges, medical centres and commercial hubs support tenant demand." },
@@ -137,7 +137,7 @@ export const newProjects: NewProjectListing[] = [
       { question: "What is the starting price of Trybe Residences @ SJ7?", answer: "Type A (730 sq.ft., 2 bedrooms) starts from RM520,000 and Type B (920 sq.ft., 3 bedrooms) starts from RM717,000 (starting SPA prices). Final nett price depends on the unit, floor and the rebate package you choose. WhatsApp for the latest price list." },
       { question: "Is Trybe Residences freehold? What is the land title?", answer: "Yes. It is a Freehold development on Commercial Title, so ownership has no expiry date." },
       { question: "When is the expected completion date?", answer: "The expected completion is March 2031. Please refer to the SPA for the official delivery of vacant possession timeline." },
-      { question: "How far is it from the LRT and BRT?", answer: "The project has a walkway link to USJ 7 Station, the LRT Kelana Jaya Line and BRT Sunway Line interchange, about 650m on foot. USJ Taipan LRT Station is about 500m away on foot." },
+      { question: "How far is it from the LRT and BRT?", answer: "The project has a walkway link to USJ 7 Station, the LRT Kelana Jaya Line and BRT Sunway Line interchange, about 400m on foot. USJ Taipan LRT Station is about 500m away on foot." },
       { question: "What furnishing packages are available?", answer: "Option 1 is a Fully Furnished package (furniture, appliances, air-conditioners, kitchen cabinet and digital lockset). Option 2 is Partly Furnished with an extra cash rebate: RM35,000 for Type A and RM45,000 for Type B." },
       { question: "What rebates and legal fee perks are offered?", answer: "Rebates include 5% Standard, 2% SPA Signing (within 21 days), 2% Easy Entry and 1% Early Bird, with an additional 5% Bumi discount available. The developer also bears the SPA and loan legal fees and disbursement, and provides 1 year of free maintenance fees. Packages are for a limited time." },
       { question: "What is the monthly maintenance fee?", answer: "The maintenance fee is RM0.42 per sq.ft., including sinking fund. The first year is free under the current package." },
