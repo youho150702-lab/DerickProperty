@@ -42,7 +42,7 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
     >
 
  {p.introduction?.length ? (
-        <Section id="introduction" title="Introduction">
+        <Section id="introduction" title="Trybe Residence's Introduction">
           <div className="max-w-3xl space-y-4 leading-relaxed text-justify">
             {p.introduction.map((para, i) => (
                 <p key={i}><Rich text={para} /></p>
@@ -62,11 +62,11 @@ export function NewProjectDetail({ p }: { p: NewProjectListing }) {
         </ul>
       </Section>
 
-      <Section id="quick-facts" title="Quick facts">
+      <Section id="quick-facts" title="Trybe Residence's Quick facts">
         <FactsTable facts={facts} />
       </Section>
 
-           <Section id="ffs" title="Unit layouts & starting price" intro="Starting SPA prices. Nett price depends on floor, facing and the package you pick.">
+           <Section id="ffs" title="Trybe Residence's Unit layouts" intro="Starting SPA prices. Nett price depends on floor, facing and the package you pick.">
         <div className="grid gap-6 sm:grid-cols-2">
           {p.units.map((u) => (
             <article key={u.id} className="flex flex-col rounded-2xl border border-slate-200 p-6">
